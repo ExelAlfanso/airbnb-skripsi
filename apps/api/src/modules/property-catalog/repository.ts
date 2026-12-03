@@ -8,7 +8,7 @@ import {
   propertyTypes,
   wishlistStates,
 } from "@airbnb-skripsi/db";
-import type { BunSQLiteDatabase } from "drizzle-orm/bun-sqlite";
+import type { SQLiteBunDatabase } from "drizzle-orm/bun-sqlite";
 import type { DrizzleD1Database } from "drizzle-orm/d1";
 import type {
   Amenity,
@@ -36,20 +36,7 @@ export interface PropertyCatalogRepository {
   getSnapshot(): Promise<PropertyCatalogSnapshot>;
 }
 
-export const catalogSchema = {
-  amenities,
-  hosts,
-  locations,
-  properties,
-  propertyAmenities,
-  propertyImages,
-  propertyTypes,
-  wishlistStates,
-};
-
-type CatalogDatabase =
-  | BunSQLiteDatabase<typeof catalogSchema>
-  | DrizzleD1Database<typeof catalogSchema>;
+type CatalogDatabase = SQLiteBunDatabase | DrizzleD1Database;
 
 export function createPropertyCatalogRepository(
   database: CatalogDatabase

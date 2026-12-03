@@ -3,10 +3,9 @@ import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { drizzle } from "drizzle-orm/bun-sqlite";
-import {
-  catalogSchema,
-  createPropertyCatalogRepository,
-} from "./modules/property-catalog/repository";
+import { createPropertyCatalogRepository } from "./modules/property-catalog/repository";
+
+const migrationDirectoryPattern = /^\d{14}_/;
 
 export async function createLocalPropertyCatalogRepository() {
   const sqlite = new Database(":memory:");
@@ -16,12 +15,15 @@ export async function createLocalPropertyCatalogRepository() {
     new URL("../../../packages/db/migrations/", import.meta.url)
   );
   const migrationFiles = (await readdir(migrationsDirectory))
-    .filter((name) => name.endsWith(".sql"))
+    .filter((name) => migrationDirectoryPattern.test(name))
     .sort();
 
   for (const migrationFile of migrationFiles) {
     sqlite.exec(
-      await readFile(join(migrationsDirectory, migrationFile), "utf8")
+      await readFile(
+        join(migrationsDirectory, migrationFile, "migration.sql"),
+        "utf8"
+      )
     );
   }
   sqlite.exec(
@@ -33,7 +35,5 @@ export async function createLocalPropertyCatalogRepository() {
     )
   );
 
-  return createPropertyCatalogRepository(
-    drizzle(sqlite, { schema: catalogSchema })
-  );
+  return createPropertyCatalogRepository(drizzle({ client: sqlite }));
 }

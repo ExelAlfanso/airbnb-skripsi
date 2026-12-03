@@ -1,0 +1,63 @@
+﻿Sumber: fahri_egi_2.m4a | transcribe.so ID 81331
+Kelompok: Kelompok A
+Sesi: Prototipe B
+
+[00:00:00] SPEAKER_00: Oke jadi untuk testingnya ini dia akan kasih beberapa objek nanti kamu filterin sampai objektif yang ngomong itu sudah selesai menurut kamu ya terus kamu so atas aplikasinya itu sambil ngomong terserah apa aja pokoknya nggak bakal ini sih nggak bakal kayak narahin jadi kayak kamu filter aja mau kemana gitu oke oke jadi yang pertama itu kamu nyari lokasi atau tempat ya tempat yang sesuai dengan lokasi sama jumlah tamu lokasi sama jumlah tamu ya oke terus nanti di situ kayak ada filter gitu ya ada ini
+
+[00:01:13] SPEAKER_01: sih tidak ada UI nanti kayak abaikan aja pokoknya lokasi dan jumlah tamu oke yang lain nih mbak ya oke gitu aku coba buka mungkin refresh dulu ya terus di sini objektifnya adalah untuk mencari tempat untuk kita nginep pas liburan ya dan juga jumlah tamu karena aku scroll scroll dulu ke bawah ternyata ada tiga tempat properti nah mungkin aku langsung fokus ini ada apa sader Bali ya coba kita cari Bali cari properti nah ada sebelas mungkin lanjut aku lebih detail lagi filternya dicampur Bali terus tipenya villa deh cari lagi ya nggak loading dan ada tiga ya ternyata terus nih ada filter urutkan juga dari pengen harga yang murah deh anda terus lanjutan pokoknya belum perlu dulu terus cari lagi oke tadi lupa ini sih urutin cuma yang teratas itu yang satu koma dua lima detailnya terus kapasitas enam tamu ya satu koma dua lima per malam mungkin kita balik lagi bandingin yang lain kalau satu koma tiga delapan ada lima tamu satu koma empat lima buat lima tamu mungkin lagi worth it yang tadi deh yang 1,25 kilatropis dengan kolam renang, oke mungkin kita simpan dulu wishlist, oke mungkin apa uknya bakal pesan yang ini sih, ya, oke, ya, wishlist, hmm, oh
+
+[00:03:24] SPEAKER_00: berarti tak reset filter dulu ya, set ada tiga enam seperti skala ke bawah macam banyak,
+
+[00:03:53] SPEAKER_01: oke semua tadi ada loadingnya, oh lagi, lagi banyak lagi, lagi, oke, oke banyak ya, dah sampai mentok nih sama properti tampilkan,
+
+[00:04:14] SPEAKER_00: oke, oke, hmm, dan harga terendah tadi yang atas defaultnya tuh kabin kayu lima
+
+[00:04:26] SPEAKER_01: delapan puluh, kalau pan rendah, eh, cari properti, oh ada lagi nih empat tiga puluh, besok nyaman untuk rumah untuk lembang, oke, lumayan, empat tiga
+
+[00:04:56] SPEAKER_00: puluh, oke, eh bentar, kayaknya tadi, udah sempet
+
+[00:05:20] SPEAKER_01: ini belum ya, kayaknya belum wishlist tadi tapi udah defaultnya wishlist deh, coba yang bawahnya ya, besok simpan ke home masih masih kesimpan, oke.
+
+[00:05:36] SPEAKER_00: ah oke oke ini kuesioner dulu oke hai ini udah sejauh mana ya masih dekat masih dekat oh
+
+[00:06:01] SPEAKER_02: baru selesai maaf ya apa apa sih
+
+[00:06:08] SPEAKER_01: yo ini langsung aja pak demo kedua dulu hmm oke
+
+[00:06:12] SPEAKER_00: si a ya oke biuser oke ya langsung aja langsung hmm hmm itu yang aku kasih yang saya itu ada dua dua link dan itu bentuknya sama tapi ada dua aja gitu loh karena ada bedanya hmm nanti aku ngasih kayak objektif singkat gitu objektif singkat ada beberapa nanti silo terus kalau bisa objektifnya sudah kalau misalnya sudah komplek beberapa objektif itu nanti si ini si kuesioner yang terus nanti dihasilkan hari oke hmm oke
+
+[00:08:23] SPEAKER_02: berarti sekarang buka link yang pertama dulu yang Airbnb
+
+[00:08:29] SPEAKER_00: itu oke oke yang B ya udah terus submit ya sel nih udah submit oke oke nggak apa-apa nah yang B oh kayak kerasa deh oke ah oh kaitan dia jangan sampai apa jangan sampai apa wishlist oh oke oke ya dah nih
+
+[00:10:02] SPEAKER_01: coba cari di Malang deh sekarang ini kan ada dengan enam ke Malang cari properti oh nggak ada Malang balik lagi deh 11 terus coba yang ke atas ini tetropolis oke oke dapat terus ini buat enam orang kalau ke bawah buat lebih banyak oke ya bangke terus kalau ter yang lain antar typenya villa deh ada tiga oke aman aman hmm
+
+[00:11:11] SPEAKER_00: Oke lanjut lagi ri. Coba nari yang ini deh, tempat yang paling murah deh.
+
+[00:11:19] SPEAKER_01: Oke dari yang Bali tadi, parisat aja deh, iris satu filter, terus keurutkan harga terendah. Yang awalnya cuma pak delapan puluh, cari lagi ke empat tiga puluh. Oke. Besar enam puluh ah.
+
+[00:11:39] SPEAKER_00: Coba bisnis. Nih skor sampai bawah. Hm. Oke coba cari kembok, tipe apartemen, harga tertinggi.
+
+[00:12:06] SPEAKER_01: Eh coba rasa puluh. Tadi ada, lagi deh. Oh ada dua nih. Terus di bisnis ya. Eh bisnis, sesuatu.
+
+[00:12:27] SPEAKER_00: Oke, oke oke.
+
+[00:12:32] SPEAKER_01: Dah.
+
+[00:12:37] UNKNOWN: Hm. Rasah rasah.
+
+[00:12:38] SPEAKER_00: Jadi di sini, dari yang lain kepengaruh.
+
+[00:12:40] UNKNOWN: Oh iya. Di form aja kali, atau gimana? Uh-huh.
+
+[00:12:41] SPEAKER_00: Coba. Oke.
+
+[00:12:42] UNKNOWN: Nih kem, di dimana?
+
+[00:12:50] SPEAKER_00: Di form. Oh form
+
+[00:13:52] SPEAKER_01: yang sama.
+
+[00:13:54] SPEAKER_00: Ya, form profesional. Oke, ada ada.
+
+[00:14:12] SPEAKER_01: Oh ya, hampir nih sih ah. Oke, Yoris, lanjutnya nggak apa-apa?

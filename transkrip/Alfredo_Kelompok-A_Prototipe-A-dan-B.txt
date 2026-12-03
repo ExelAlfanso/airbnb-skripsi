@@ -1,0 +1,21 @@
+﻿Sumber: alfredo.m4a | transcribe.so ID 82033
+Kelompok: Kelompok A
+Sesi: Prototipe A dan B
+
+[00:01:14] SPEAKER_00: Tapi ini datanya nggak statik. Datanya nggak statik.
+
+[00:01:19] UNKNOWN: Oke.
+
+[00:01:20] SPEAKER_00: Bercepat sih tindain ini ya. Cuman waktu nggak save, harusnya ada micro interaction yang kayak ngebantu konvensi usahanya bahwa oh ini lagi udah aktif nih. Terus kayak juga seharusnya ada. Ini kegagalan sih maksudnya untuk ukuran, maksudnya kayak lebih kecil gitu biar komparasi antara satu dan lainnya gampang menurut saya.
+
+[00:01:56] SPEAKER_01: Terus.
+
+[00:01:58] SPEAKER_00: Paling waktu dihopper ke tiap kartu interaksinya cuma di gambarnya sih. Kalau di mobile nggak bisa gitu. Harusnya kayak di tiap ngeklik kartunya harus langsung bisa semua gitu. Kaya nggak harus mesin di tulisannya menurut saya. Ini harusnya bisa di review sih. Cepat atau aku bisa ngalamin lebih dalam. Mas aku nggak harus ngasum kayak gini. Gimana sih developernya? Lagi lagi.
+
+[00:02:41] UNKNOWN: Halo. Ini terus sekali.
+
+[00:02:47] SPEAKER_00: ganti filter ganti filter, ui, oke harus, kalau mau ganti harus atas bawah atas bawah atas bawah gini, susah ui, udah lah udah udah coba gini stop stop stop, kayak, terus
+
+[00:03:08] SPEAKER_02: normu dari dua itu ada bedanya,
+
+[00:03:12] SPEAKER_00: nggak ada kerasa beda yang signifikan sih, nggak ada, iya, hahaha, eh, eh sih coba coba coba coba coba, nggak signifikan sih, kayak, kalau pun anda perbaiki paling kayak seprasekian detik aja, dan nggak nggak ganggu user banget, ada, ada lagi, hm, ada lagi, nggak ada selain ui ux problem yang tadi aku sebutkan, sama ini juga drop down, gamenya terlalu konyol anjing atau kau, penyakit kawan jing, solusi gini coba, kan faktor dekat dia, harusnya ada format rupiahnya, terus nggak usah ini baru kalau di sini, baru kalau jumlah tamu kamar tidur segala macam kau bikin dia drop down, daripada ginian kecil banget lagi, kalau di mobile susah jadinya, kalau sudah kayak field biasa aja, oke, udah tancang jadi juri belum, udah tancang jadi juri belum, sudah, oke.

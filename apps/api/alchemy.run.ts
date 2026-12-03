@@ -1,5 +1,5 @@
+import { D1, providers, state, Website, Worker } from "@alchemy.run/cloudflare";
 import { Stack } from "alchemy";
-import { D1, providers, state, Website, Worker } from "alchemy/Cloudflare";
 import { gen } from "effect/Effect";
 
 export default Stack(
@@ -10,14 +10,14 @@ export default Stack(
   },
   gen(function* () {
     const database = yield* D1.Database("CatalogDatabase", {
-      migrationsDir: "../../packages/db/migrations",
+      migrations: "../../packages/db/migrations",
       importFiles: ["../../packages/db/seeds/catalog.sql"],
       primaryLocationHint: "apac",
     });
 
     const api = yield* Worker("Api", {
       main: "./src/worker.ts",
-      domain: "airbnb-skripsi-api.alfanso.xyz",
+      domain: "airbnb-skripsi-api.alfanso.dev",
       workersDev: false,
       compatibility: {
         date: "2026-08-12",
@@ -28,7 +28,7 @@ export default Stack(
     });
     const prototypeA = yield* Website.Vite("PrototypeA", {
       rootDir: "../airbnb-vue-app",
-      domain: "airbnb-skripsi-a.alfanso.xyz",
+      domain: "airbnb-skripsi-a.alfanso.dev",
       workersDev: false,
       env: {
         VITE_API_URL: api.url.as<string>(),
@@ -41,7 +41,7 @@ export default Stack(
 
     const prototypeB = yield* Website.Vite("PrototypeB", {
       rootDir: "../airbnb-svelte-app",
-      domain: "airbnb-skripsi-b.alfanso.xyz",
+      domain: "airbnb-skripsi-b.alfanso.dev",
       workersDev: false,
       env: {
         VITE_API_URL: api.url.as<string>(),
@@ -53,7 +53,7 @@ export default Stack(
     });
     const prototypeC = yield* Website.Vite("PrototypeC", {
       rootDir: "../airbnb-react-app",
-      domain: "airbnb-skripsi-c.alfanso.xyz",
+      domain: "airbnb-skripsi-c.alfanso.dev",
       workersDev: false,
       env: {
         VITE_API_URL: api.url.as<string>(),
