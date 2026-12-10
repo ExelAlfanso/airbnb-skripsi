@@ -1,0 +1,71 @@
+Sumber: fahri_egi_chindy.MP3 | transcribe.so ID 82120
+Kelompok: Kelompok A
+Sesi: Prototipe B (CSV baris 11)
+Cakupan: Bagian yang dapat dipetakan dari rekaman gabungan. Pada 00:17:20 Chindy menanyakan B sebagai sesi berikutnya. Ucapan pada 00:22:41 mengindikasikan peralihan ke tugas yang sama. Aktivitas pada prototipe terlihat dari isi ucapan mulai 00:23:19. Detik awal sesi belum dipastikan terhadap rekaman asli.
+Catatan: Timestamp mengikuti rekaman induk. Nomor speaker mengikuti pemetaan kerja per berkas. Bagian yang tidak jelas dipertahankan sebagaimana hasil transkripsi otomatis.
+
+PENGERJAAN TUGAS — 00:23:19–00:25:04
+
+[00:23:19] Speaker 2: Ganti ya, berarti ini jadi di Lombok. coba. rekomendasi harga tertinggi coba rating deh. harga. हम्म दो जिताया maksimum empat juta. gần lắm jumlah tamu empat. dua amatnya. sama tidur dua. sarebbero partiti.
+
+[00:24:45] Speaker 2: kalau nggak ketemu diituin aja lagi ya diotak atik aja filternya. Dapat pilihan jadi sanggigi. Uda.
+
+[00:25:04] Speaker 2: Beri submit untuk ada respon saja. Okay.
+
+TANYA JAWAB SETELAH TUGAS — 00:25:19–00:27:10
+
+[00:25:19] Moderator: By the way, sin dia ada yang kerasa beda enggak sin?
+
+[00:25:29] [atribusi belum terverifikasi]: Ada enggak sin? Tidak.
+
+[00:25:31] [atribusi belum terverifikasi, kode otomatis 03]: Ia lagi enggak ada.
+
+[00:25:36] Moderator: Tu kan, tu kan, cuma cuma anak IT doang yang tahu tahu.
+
+[00:25:43] Speaker 2: Cuba kasih tahu, cuba kasih tahu apa bedanya soal.
+
+[00:25:46] [atribusi belum terverifikasi, kode otomatis 03]: Benar enggak soal itu?
+
+[00:25:48] Moderator: Ya, submit dulu lah.
+
+[00:25:50] [atribusi belum terverifikasi, kode otomatis 03]: Ya, submit, submit dulu, submit dulu.
+
+[00:25:51] Speaker 2: Ijangan, ijaran. Terus apa dong? Kan ini biar pendukung penelitiannya dia, gimana? Uda.
+
+[00:26:01] [atribusi belum terverifikasi, kode otomatis 01]: Iya, ntar ntar tarpek.
+
+[00:26:09] Speaker 2: Barusan kelompok A ya berarti?
+
+[00:26:10] [atribusi belum terverifikasi]: A udah, ntar.
+
+[00:26:11] Speaker 2: Kelompok B perlu type B kan berarti? Okay.
+
+[00:26:15] [atribusi belum terverifikasi, kode otomatis 03]: Apa mau di sekolah kecil?
+
+[00:26:26] [atribusi belum terverifikasi, kode otomatis 01]: Iya sih.
+
+[00:26:26] [atribusi belum terverifikasi, kode otomatis 03]: Tidak apa-apa lah.
+
+[00:26:29] Moderator: Jangan sumpah, jangan sumpah. Karena karena aku juga ngasal, jadi kayak what the hell, apa ini?
+
+[00:26:34] [atribusi belum terverifikasi, kode otomatis 01]: Oh, lah kan penelitian. Tapi sudah tahu lah soal.
+
+[00:26:39] Speaker 2: Iya. Tapi lebih suka yang tadi sih, yang tadi itu berarti A ya.
+
+[00:26:50] [atribusi belum terverifikasi, kode otomatis 03]: Kenapa tu lebih suka?
+
+[00:26:54] Speaker 2: Lebih mudah, lebih mudah langsung ketemu. Anjir.
+
+[00:27:00] [atribusi belum terverifikasi, kode otomatis 03]: Kali-kali anjir.
+
+[00:27:02] [atribusi belum terverifikasi, kode otomatis 01]: Kami bener, ya bisa jadi. Bener, bener.
+
+[00:27:02] Moderator: Kita tahu, kita tahu.
+
+[00:27:05] [atribusi belum terverifikasi, kode otomatis 03]: Iya. Ada.
+
+[00:27:10] [atribusi belum terverifikasi, kode otomatis 01]: Alasannya masuk akal.
+
+ISIAN KUESIONER — 00:27:48
+
+[00:27:48] Speaker 2: Ininya diisi lagi berarti yang satu sampai tujuh.

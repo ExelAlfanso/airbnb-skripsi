@@ -2,96 +2,96 @@
 Kelompok: Kelompok B
 Sesi: Prototipe B dan A
 
-[00:00:00] SPEAKER_00: Oke mulai ya. Jadi di situ kan ada filter lanjutan, coba klik. Nah jadi tugas lo cari cari villa berdasarkan jumlah tamu minimumnya doang. Eh terus coba cari apa gitu kayak villa gitu coba. Oke cari. Terus nggak dapet, coba keywordnya yang lain juga. Nah ini boleh deh. Oke skip deh, skip dulu. Kembali ke hasil dulu, tuh back dulu, back dulu. Oke selanjutnya reset filter lagi, coba reset filter. Terus lo cari tempat lagi, tapi sekarang lo mainin filter-filternya tuh kayak harga minimumnya berapa, maksimumnya berapa, harga terendah berapa gitu.
+[00:00:00] Moderator: Oke mulai ya. Jadi di situ kan ada filter lanjutan, coba klik. Nah jadi tugas lo cari cari villa berdasarkan jumlah tamu minimumnya doang. Eh terus coba cari apa gitu kayak villa gitu coba. Oke cari. Terus nggak dapet, coba keywordnya yang lain juga. Nah ini boleh deh. Oke skip deh, skip dulu. Kembali ke hasil dulu, tuh back dulu, back dulu. Oke selanjutnya reset filter lagi, coba reset filter. Terus lo cari tempat lagi, tapi sekarang lo mainin filter-filternya tuh kayak harga minimumnya berapa, maksimumnya berapa, harga terendah berapa gitu.
 
-[00:01:16] SPEAKER_01: Ini tiga puluh ribu.
+[00:01:16] Speaker 2: Ini tiga puluh ribu.
 
-[00:01:23] UNKNOWN: Terus kasih dulu.
+[00:01:23] [atribusi belum terverifikasi]: Terus kasih dulu.
 
-[00:01:41] SPEAKER_00: Oke terus coba lo sort sort ini dari harga terendah coba. Itu ada urutan tuh, ada drop down.
+[00:01:41] Moderator: Oke terus coba lo sort sort ini dari harga terendah coba. Itu ada urutan tuh, ada drop down.
 
-[00:02:00] UNKNOWN: Eh?
+[00:02:00] [atribusi belum terverifikasi]: Eh?
 
-[00:02:00] SPEAKER_00: Ada tulisan. Hello bro bro, apa kabar? Oke oke sih. Terus lo coba klik salah satu, terus lo klik simpan, terus lo balik lagi.
+[00:02:00] Moderator: Ada tulisan. Hello bro bro, apa kabar? Oke oke sih. Terus lo coba klik salah satu, terus lo klik simpan, terus lo balik lagi.
 
-[00:02:15] SPEAKER_01: Hi, lo mau sama siapa sih Chris?
+[00:02:15] Speaker 2: Hi, lo mau sama siapa sih Chris?
 
-[00:02:19] SPEAKER_00: Airbnb. Back back. Eh coba lo ini yang klik yang belum ke wish list. Simpan terus balik lagi. Oke terus lo reset filter coba. Nah terus lo coba ke paling bawah, terus lo hot more sampai mentok. Oke siap Oke sudah lo jawab kuesioner dari yang sesi B itu kuesionernya itu Oke nama lengkap tanggal lahir terus boleh nambah ini nggak Ajay si sarjana tuh Eh nggak bisa perangkatnya nggak di desktop
+[00:02:19] Moderator: Airbnb. Back back. Eh coba lo ini yang klik yang belum ke wish list. Simpan terus balik lagi. Oke terus lo reset filter coba. Nah terus lo coba ke paling bawah, terus lo hot more sampai mentok. Oke siap Oke sudah lo jawab kuesioner dari yang sesi B itu kuesionernya itu Oke nama lengkap tanggal lahir terus boleh nambah ini nggak Ajay si sarjana tuh Eh nggak bisa perangkatnya nggak di desktop
 
-[00:03:36] SPEAKER_02: desktop Krisna mesti gak sih nunggu Krisna Iya gue desktop high end lah ya low
+[00:03:36] [atribusi belum terverifikasi, kode otomatis 02]: desktop Krisna mesti gak sih nunggu Krisna Iya gue desktop high end lah ya low
 
-[00:03:44] SPEAKER_00: end aja low end gue butuh data low end Oke terus tampak urutan B prototipe B Oke nah itu dikosongin aja dulu Nah di sini ada dua puluh enam pertanyaan ini lo sejujur jujurnya aja terserah terus kalau misalnya kalau ada kata-kata yang membingungkan lo apa isi aja soalnya agak aneh juga ini berdasarkan handbook soalnya langsung isi aja Kris buat-buat saja Eh gue masih ambil lihat ya Oke ini lo lagi record Iya Eh jar lo jadi responden gue ya di sini ya Iya Ajay Supaya gue butuh tiga lagi nih ini Krisna terus butuh dua lagi lo satu lagi anjing
+[00:03:44] Moderator: end aja low end gue butuh data low end Oke terus tampak urutan B prototipe B Oke nah itu dikosongin aja dulu Nah di sini ada dua puluh enam pertanyaan ini lo sejujur jujurnya aja terserah terus kalau misalnya kalau ada kata-kata yang membingungkan lo apa isi aja soalnya agak aneh juga ini berdasarkan handbook soalnya langsung isi aja Kris buat-buat saja Eh gue masih ambil lihat ya Oke ini lo lagi record Iya Eh jar lo jadi responden gue ya di sini ya Iya Ajay Supaya gue butuh tiga lagi nih ini Krisna terus butuh dua lagi lo satu lagi anjing
 
-[00:04:57] SPEAKER_01: At lambat apa maksudnya Website
+[00:04:57] Speaker 2: At lambat apa maksudnya Website
 
-[00:05:00] SPEAKER_00: ya Mungkin performan website-nya mungkin Lah
+[00:05:00] Moderator: ya Mungkin performan website-nya mungkin Lah
 
-[00:05:05] SPEAKER_01: kenapa cepatnya di kiri
+[00:05:05] Speaker 2: kenapa cepatnya di kiri
 
-[00:05:07] SPEAKER_00: Emang itu Kris agak aneh berdasarkan handbooknya Nyuwi ini ya Gimbal Gimbal
+[00:05:07] Moderator: Emang itu Kris agak aneh berdasarkan handbooknya Nyuwi ini ya Gimbal Gimbal
 
-[00:05:35] SPEAKER_02: Oh ya Mike, benar Mike, buat pakai anjing. Jumpa Mike lagi ya. Mike, Mike, Mike, Mike, Mike, Mike. Audio, beli lagi. Anjing.
+[00:05:35] [atribusi belum terverifikasi, kode otomatis 02]: Oh ya Mike, benar Mike, buat pakai anjing. Jumpa Mike lagi ya. Mike, Mike, Mike, Mike, Mike, Mike. Audio, beli lagi. Anjing.
 
-[00:06:07] SPEAKER_00: Ada. Oda, oda. Kirim tu tu nih. Ya, kirim. Sekarang kapal terbang.
+[00:06:07] Moderator: Ada. Oda, oda. Kirim tu tu nih. Ya, kirim. Sekarang kapal terbang.
 
-[00:06:25] SPEAKER_01: Hm? Sama ke tadi?
+[00:06:25] Speaker 2: Hm? Sama ke tadi?
 
-[00:06:27] SPEAKER_00: Sama. Juma tamu, jari terang.
+[00:06:27] Moderator: Sama. Juma tamu, jari terang.
 
-[00:06:34] UNKNOWN: Kalau dia safe lagi?
+[00:06:34] [atribusi belum terverifikasi]: Kalau dia safe lagi?
 
-[00:06:37] SPEAKER_00: Okay, coba-coba jalan bisnis salah satu, terus dia balik lagi.
+[00:06:37] Moderator: Okay, coba-coba jalan bisnis salah satu, terus dia balik lagi.
 
-[00:06:51] UNKNOWN: Rekodan di. Rekodan pasang.
+[00:06:51] [atribusi belum terverifikasi]: Rekodan di. Rekodan pasang.
 
-[00:06:59] SPEAKER_00: Okay, terus urut terendah coba.
+[00:06:59] Moderator: Okay, terus urut terendah coba.
 
-[00:07:01] UNKNOWN: Ya.
+[00:07:01] [atribusi belum terverifikasi]: Ya.
 
-[00:07:01] SPEAKER_00: Tak apa, gas aja, coba aja, langsung. Nada.
+[00:07:01] Moderator: Tak apa, gas aja, coba aja, langsung. Nada.
 
-[00:07:04] UNKNOWN: C.
+[00:07:04] [atribusi belum terverifikasi]: C.
 
-[00:07:05] SPEAKER_00: Terus coba juma tamu tu, juma tamu, sudah bincang tadi.
+[00:07:05] Moderator: Terus coba juma tamu tu, juma tamu, sudah bincang tadi.
 
-[00:07:15] SPEAKER_01: Oda, oda.
+[00:07:15] Speaker 2: Oda, oda.
 
-[00:07:16] UNKNOWN: Terus.
+[00:07:16] [atribusi belum terverifikasi]: Terus.
 
-[00:07:19] SPEAKER_00: You know, you know.
+[00:07:19] Moderator: You know, you know.
 
-[00:07:41] SPEAKER_01: You know.
+[00:07:41] Speaker 2: You know.
 
-[00:07:46] UNKNOWN: 5000, 5000 atau sebut lima juta.
+[00:07:46] [atribusi belum terverifikasi]: 5000, 5000 atau sebut lima juta.
 
-[00:07:47] SPEAKER_01: Lima. Ini balik.
+[00:07:47] Speaker 2: Lima. Ini balik.
 
-[00:07:48] UNKNOWN: Terendah. Ini. Hop. Terus? Okey, ada. Oda. Belum, belum. Nee.
+[00:07:48] [atribusi belum terverifikasi]: Terendah. Ini. Hop. Terus? Okey, ada. Oda. Belum, belum. Nee.
 
-[00:08:09] SPEAKER_00: Oke. Tapi menurut lo dari dua itu ada perbedaan nggak, Chris?
+[00:08:09] Moderator: Oke. Tapi menurut lo dari dua itu ada perbedaan nggak, Chris?
 
-[00:08:27] SPEAKER_01: Nggak.
+[00:08:27] Speaker 2: Nggak.
 
-[00:08:28] SPEAKER_00: Oke. Jawabnya jawab lagi tuh.
+[00:08:28] Moderator: Oke. Jawabnya jawab lagi tuh.
 
-[00:08:38] SPEAKER_01: Nih daftar lo n.
+[00:08:38] Speaker 2: Nih daftar lo n.
 
-[00:08:45] UNKNOWN: A.
+[00:08:45] [atribusi belum terverifikasi]: A.
 
-[00:08:45] SPEAKER_00: Kelompok B. Tetap A.
+[00:08:45] Moderator: Kelompok B. Tetap A.
 
-[00:08:49] SPEAKER_01: Saya tidak menyadari adanya perubahan.
+[00:08:49] Speaker 2: Saya tidak menyadari adanya perubahan.
 
-[00:09:17] SPEAKER_00: Panas sekali.
+[00:09:17] Moderator: Panas sekali.
 
-[00:09:36] UNKNOWN: Lupa lagi?
+[00:09:36] [atribusi belum terverifikasi]: Lupa lagi?
 
-[00:10:01] SPEAKER_02: Apa? Sesuai najis lagi sebisanya.
+[00:10:01] [atribusi belum terverifikasi, kode otomatis 02]: Apa? Sesuai najis lagi sebisanya.
 
-[00:10:08] SPEAKER_00: Ya ya ya ya. Yang buat apa nih lo? Kirim. Kirim. Kirim lagi. Banyak masih semester berapa nih lo? Banyak masih masih semester berapa? Semester depan kan harusnya skripsi.
+[00:10:08] Moderator: Ya ya ya ya. Yang buat apa nih lo? Kirim. Kirim. Kirim lagi. Banyak masih semester berapa nih lo? Banyak masih masih semester berapa? Semester depan kan harusnya skripsi.
 
-[00:10:10] SPEAKER_02: Eh enggak.
+[00:10:10] [atribusi belum terverifikasi, kode otomatis 02]: Eh enggak.
 
-[00:10:11] SPEAKER_00: Kegagalan siapa tahun lalu? Kirim ya. Ya kirim kirim.
+[00:10:11] Moderator: Kegagalan siapa tahun lalu? Kirim ya. Ya kirim kirim.
 
-[00:10:12] SPEAKER_02: Nah.
+[00:10:12] [atribusi belum terverifikasi, kode otomatis 02]: Nah.

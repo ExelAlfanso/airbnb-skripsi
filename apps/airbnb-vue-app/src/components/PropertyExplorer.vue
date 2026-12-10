@@ -11,11 +11,14 @@
     createCatalogSearchParams,
     createDefaultFilters,
     createPropertyPath,
+    ACTIVE_CATALOG_SIZE,
+    CATALOG_SWITCH_ENABLED,
     fetchCatalogOptions,
     fetchPropertyDetail,
     fetchPropertyPage,
     parseCatalogFilters,
     parsePropertySlug,
+    switchCatalogSize,
   } from "../catalog";
   import PropertyDetail from "./PropertyDetail.vue";
   import PropertyGrid from "./PropertyGrid.vue";
@@ -247,6 +250,15 @@
         <span class="brand__mark" aria-hidden="true">A</span>
         <span translate="no">Airbnb</span>
       </a>
+      <div v-if="CATALOG_SWITCH_ENABLED" class="catalog-switch">
+        <p class="catalog-switch__status" aria-live="polite">
+          Dataset aktif: {{ ACTIVE_CATALOG_SIZE === "36" ? "36" : "10.000" }}
+          properti
+        </p>
+        <button class="catalog-switch__button" type="button" @click="switchCatalogSize">
+          Pindah ke {{ ACTIVE_CATALOG_SIZE === "36" ? "10.000" : "36" }} data
+        </button>
+      </div>
     </header>
 
     <main id="main-content" class="container">

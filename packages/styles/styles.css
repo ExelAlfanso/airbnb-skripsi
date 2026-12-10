@@ -151,6 +151,34 @@ select:disabled {
   border-radius: 50% 50% 50% 0.7rem;
 }
 
+.catalog-switch {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.catalog-switch__status {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.catalog-switch__button {
+  min-height: 2.5rem;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: var(--ink);
+  white-space: nowrap;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+}
+
+.catalog-switch__button:hover {
+  border-color: var(--ink);
+}
+
 .hero {
   padding: clamp(3rem, 7vw, 6.5rem) 0 2.5rem;
 }
@@ -839,6 +867,11 @@ select:disabled {
     align-items: flex-start;
     justify-content: center;
     padding-block: 1rem;
+  }
+
+  .catalog-switch {
+    justify-content: space-between;
+    width: 100%;
   }
 
   .hero h1 {

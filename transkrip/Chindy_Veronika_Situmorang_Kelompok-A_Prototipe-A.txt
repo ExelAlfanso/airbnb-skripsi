@@ -1,0 +1,50 @@
+Sumber: Chindy.MP3 | transcribe.so ID 84682
+Kelompok: Kelompok A
+Sesi: Prototipe A (CSV baris 10)
+Catatan pemetaan: Pada 00:06:34, partisipan menanyakan prototipe B sebagai sesi berikutnya. Bagian sesi B terdapat dalam transkrip gabungan sebelumnya dan terkait dengan CSV baris 11.
+
+[00:00:10] [atribusi belum terverifikasi]: Oke.
+
+[00:00:10] [atribusi belum terverifikasi, kode otomatis 00]: Iya. Oke.
+
+[00:00:25] [atribusi belum terverifikasi]: Oke.
+
+[00:00:32] [atribusi belum terverifikasi, kode otomatis 00]: Ada ada nyari tempat orang gitu
+
+[00:01:02] Speaker 2: gitu. Oke. Ini tuh kayak bandingin yang A sama yang B berarti.
+
+[00:01:27] [atribusi belum terverifikasi]: Oke.
+
+[00:01:53] Moderator: Cindy Veronica aku nggak bersuara.
+
+[00:02:09] Speaker 2: Hah iya udah lagi maksudnya nih udah lagi ituin.
+
+[00:02:18] Moderator: Sambil sambil jelasin sel.
+
+[00:02:24] [atribusi belum terverifikasi, kode otomatis 03]: Diam dem baik Cindy.
+
+[00:02:25] [atribusi belum terverifikasi, kode otomatis 00]: Oh ini tuh harus harus di harus dikasih tahu aku lagi ngapain gitu.
+
+[00:02:31] Speaker 2: Oh harus gitu malu. Oh ini tuh harus harus di harus dikasih tahu aku lagi ngapain gitu.
+
+[00:02:33] [atribusi belum terverifikasi, kode otomatis 00]: Oh harus gitu malu. Oke. Ih, oh, yaudah.
+
+[00:03:02] Speaker 2: Ini kalau misalnya di fitur cari kan nih bisa cari nih villa di Bali gitu. Nah kalau misalnya mau bi mau cari villa di Bandung bisa. Oke. Ini lokasi. Maksudnya ini setiap yang aku pencet, setiap yang aku klik itu aku ngomong.
+
+[00:03:24] [atribusi belum terverifikasi, kode otomatis 00]: Kayak, oh, oke.
+
+[00:03:30] Speaker 2: Iya, iya, iya.
+
+[00:03:31] [atribusi belum terverifikasi, kode otomatis 00]: Oke.
+
+[00:03:35] Speaker 2: Ini ceritanya mau liburannya di Lembang ya. Nipunya apartmen. Kita cari dari harga terendah. Kalau filter lanjutannya ini harus dipakai juga. Oke. Harga minimumnya ada gak yang lima ratus ribu? Oke, harga minimumnya aku bikin lima ratus. Maksimum di satu juta.
+
+[00:04:31] [atribusi belum terverifikasi]: Jumlah tamu dua. Jumlah kamar satu, dua. Ameniti, wifi. Abis itu langsung cari properti gitu. No properti ditemukan. Harganya tuh harus pakai titik atau nol
+
+[00:04:36] Speaker 2: doang so. Lima ratus ribu satu juta. Ada nih lima properti ditemukan. Rumah keluarga, ada kabin keluarga perempuan. Ini bikin sih bikin sendiri so. Oh, bikin ayah pagi ini bisa. Kukil ya. Yaudah nih ceritanya mau apartemen keluarga udah rasa juk tujuh ratus enam puluh ribu per malam. Memuat itu properti. Ini yang punya beneran Ayu Lestari. Udah nih, terus?
+
+[00:06:30] [atribusi belum terverifikasi, kode otomatis 03]: Nanti di kotak beneran.
+
+[00:06:33] [atribusi belum terverifikasi, kode otomatis 00]: Oke.
+
+[00:06:34] Speaker 2: Yang yang B nya nggak? Prototype yang B nya?

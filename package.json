@@ -14,6 +14,7 @@
     "dev:react": "pnpm --filter @airbnb-skripsi/react-app dev",
     "dev:vue": "pnpm --filter @airbnb-skripsi/vue-app dev",
     "dev:svelte": "pnpm --filter @airbnb-skripsi/svelte-app dev",
+    "jupyter:analysis": "uv run --project apps/pengujian_python python -m jupyterlab apps/pengujian_python/analisis_pengujian.ipynb",
     "build": "pnpm -r build",
     "check": "ultracite check",
     "fix": "ultracite fix",

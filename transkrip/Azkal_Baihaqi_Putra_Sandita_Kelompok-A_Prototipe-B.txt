@@ -1,0 +1,70 @@
+Sumber: azkal_b.txt | Lampiran pengguna
+Kelompok: Kelompok A
+Sesi: Prototipe B
+Catatan penyuntingan: Lampiran asli tidak memuat timestamp atau label pembicara. Giliran Moderator dan Speaker direkonstruksi dari isi percakapan serta urutan tugas. Bagian yang atribusinya tidak cukup jelas ditandai; timestamp tidak ditambahkan.
+
+Moderator: Sip, oke, sip. Untuk B ini objektifnya masih sama sih, tapi sekarang lo search guest house.
+
+Speaker: Okay, this house.
+
+Moderator: Oke, dari guest house. Nah, sekarang lo pakai jumlah tamunya, pakai filter lanjutan lagi yang tadi.
+
+Speaker: Oke, jumlah tamunya sekarang tiga. Cari properti? Oh, nggak ada. Nggak ada. Coba jumlah tamunya satu deh. Satu deh. Oke, ada tujuh.
+
+Moderator: Terus next lo sort ke harga terendah.
+
+Speaker: Sort ke harga terendah. Oke, siap.
+
+Moderator: Terus lo klik salah satu, terus lo wishlist, terus balik lagi.
+
+[Atribusi belum terverifikasi]: Não sei, isso é. Terus bermain. Sukses. Oke.
+
+Moderator: Terus lo reset filter. Terus lo load more sampai mentok lagi.
+
+Speaker: Jujur, bedanya apa? Gue nggak paham nih.
+
+Moderator: Sabar, sabar. Oke.
+
+Moderator: Eh, kurang satu task lagi. Itu pakai filter yang harga maksimum dan minimum.
+
+Speaker: Oh, ya.
+
+Moderator: Harga maksimumnya, harga maksimumnya tujuh juta. Harga minimumnya tiga ratus ribu.
+
+Speaker: Oke. Sudah. Oke. Siap.
+
+Moderator: Menurut lo ada perbedaannya nggak?
+
+Speaker: Aku tidak bisa melihat ini perbedaannya, Pak, jujur.
+
+Moderator: Oh, dari performansnya, kira-kira lo ngelihat nggak secara loading dan lain-lain?
+
+Speaker: Aman, nggak ada beda ya.
+
+Speaker: Nggak ada beda sih. Aman sih.
+
+Moderator: Siap, siap. Langsung jawab, jawab, jawab kuesionernya, bro.
+
+Speaker: Oke.
+
+[Atribusi belum terverifikasi]: Kirim jawaban lagi, memang beda ya? Pasti bener ya, bro?
+
+Speaker: Sebenarnya kayak di loading-loadingnya sih, tapi kayak emang nggak signifikan sih secara komputasional.
+
+Moderator: Oke, bakal kelihatan kalau secara UX kayak emang emang nggak kelihatan sih, mostly.
+
+Speaker: Oh, ini kelompok urutan nih apa nih?
+
+Moderator: Kelompok lo A. Kelompok A itu kayak kelompok within-subject-nya gitulah. Terus seperti itu pas sesi B, ya?
+
+Speaker: Benar. Perbedaan di gue harus isi apa?
+
+Moderator: Terserah, kalau nggak ada perbedaan juga nggak apa-apa, gitu.
+
+Speaker: Tidak merasakan perbedaan.
+
+Speaker: Jinangkan dapat dipahami, ya, kemudian dipelajari, bermanfaat, menasihkan, menarik, dapat diprediksi, Pak, berdaya tarik, mendukung, baik, sederhana. Membinakan. Ini yang bagus yang lazim apa terdepan sih? Lazimnya lah. Senormalnya.
+
+[Atribusi belum terverifikasi]: Yang mana? Ah, motivasi, menurunkan ekspektasi. Efeknya jelas, praktis, terbanyak. Yang kedua adalah menggunakan motivasi. Nah. Gila-gila-gila, keren banget, keren banget.
+
+Moderator: Eh, tapi lo, lo, lo bedain coba, lo coba kayak side by side gitu. Kayak A sama B apa bedanya menurut lo?

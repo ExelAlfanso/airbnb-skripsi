@@ -2,66 +2,66 @@
 Kelompok: Kelompok A
 Sesi: Prototipe A
 
-[00:00:00] SPEAKER_00: pertama lo nyari tempat yang sesuai lokasi yang lo mau, sama lo nyari jumlah tamu tertentu gitu.
+[00:00:00] Moderator: pertama lo nyari tempat yang sesuai lokasi yang lo mau, sama lo nyari jumlah tamu tertentu gitu.
 
-[00:00:13] SPEAKER_01: Gue mau Lombok. Lokasi Senggigi Lombok, tipe villa deh.
+[00:00:13] Speaker 2: Gue mau Lombok. Lokasi Senggigi Lombok, tipe villa deh.
 
-[00:00:18] SPEAKER_00: Ini ada filter, bisa apa? Oh oke oke.
+[00:00:18] Moderator: Ini ada filter, bisa apa? Oh oke oke.
 
-[00:00:58] SPEAKER_01: Minimal. Mau nyari berdasarkan jumlah tamu. Ini jangan dipakai dulu. Oh jangan dipakai dulu.
+[00:00:58] Speaker 2: Minimal. Mau nyari berdasarkan jumlah tamu. Ini jangan dipakai dulu. Oh jangan dipakai dulu.
 
-[00:01:00] SPEAKER_00: Jumlah tamunya? Jumlah tamu nggak. Dimana? Tamu minimum ya tujuh, dah. Terus?
+[00:01:00] Moderator: Jumlah tamunya? Jumlah tamu nggak. Dimana? Tamu minimum ya tujuh, dah. Terus?
 
-[00:01:00] UNKNOWN: Terus.
+[00:01:00] [atribusi belum terverifikasi]: Terus.
 
-[00:01:00] SPEAKER_01: Ya udah lo cari. Cari ya. Oke. Oh ada tuh, lo pilih yang mana?
+[00:01:00] Moderator: Ya udah lo cari. Cari ya. Oke. Oh ada tuh, lo pilih yang mana?
 
-[00:01:05] SPEAKER_00: Hmm. Oh ini lucunya.
+[00:01:05] Moderator: Hmm. Oh ini lucunya.
 
-[00:01:05] SPEAKER_01: Oke oke. Udah udah udah. Terus kembali lagi. Kembali lagi. Kembali kehasil ya. Ya. Terus lo nyari tempat berdasarkan harga, tipe, kapasitas dan fasilitas. Oke berarti ini ini nggak apa-apa dibiarin, tapi gue tambahin lagi nih di sini. Oke harga minimum dari satu juta deh.
+[00:01:05] Moderator: Oke oke. Udah udah udah. Terus kembali lagi. Kembali lagi. Kembali kehasil ya. Ya. Terus lo nyari tempat berdasarkan harga, tipe, kapasitas dan fasilitas. Oke berarti ini ini nggak apa-apa dibiarin, tapi gue tambahin lagi nih di sini. Oke harga minimum dari satu juta deh.
 
-[00:01:11] SPEAKER_00: Tujuh dua tiga. Maksimum sepuluh juta. Tujuh dua tiga. Tujuh dua tiga. Jumlah kamar diisi juga nih.
+[00:01:11] Moderator: Tujuh dua tiga. Maksimum sepuluh juta. Tujuh dua tiga. Tujuh dua tiga. Jumlah kamar diisi juga nih.
 
-[00:01:12] SPEAKER_01: Kamar tidur tiga, tempat tidur tiga, kamar mandi tiga. Amenitas wajib. Gue mau yang AC. Oke. Cari ya. Udah nih.
+[00:01:12] Speaker 2: Kamar tidur tiga, tempat tidur tiga, kamar mandi tiga. Amenitas wajib. Gue mau yang AC. Oke. Cari ya. Udah nih.
 
-[00:01:30] SPEAKER_00: Udah. Udah. Terus. Udah. Lo cari lagi tempat di. Cari yang termurah. Cari yang termurah.
+[00:01:30] Moderator: Udah. Udah. Terus. Udah. Lo cari lagi tempat di. Cari yang termurah. Cari yang termurah.
 
-[00:01:43] SPEAKER_01: Dengan tempat yang sama. Harga yang termurah. Termurah berarti nggak rupiah dong. Harga maksimumnya nol juga, jangan dong. Sejuta deh. Satu dua tiga. Tujuh dua. Dengan kapasitas yang sama. Cari properti. Nol. Gak ada.
+[00:01:43] Speaker 2: Dengan tempat yang sama. Harga yang termurah. Termurah berarti nggak rupiah dong. Harga maksimumnya nol juga, jangan dong. Sejuta deh. Satu dua tiga. Tujuh dua. Dengan kapasitas yang sama. Cari properti. Nol. Gak ada.
 
-[00:02:04] SPEAKER_00: Coba cari lagi. Atau nggak lo bisa pakai filter lain? Bisa menggampangkan lo dapat properti yang paling murah. Kalau gue ganti ini nggak apa kan?
+[00:02:04] Moderator: Coba cari lagi. Atau nggak lo bisa pakai filter lain? Bisa menggampangkan lo dapat properti yang paling murah. Kalau gue ganti ini nggak apa kan?
 
-[00:02:10] SPEAKER_01: Satu satu aja. Satu satu. Oke. Cari properti. Tidak ditemukan. Nara lo bisa pakai ini. Rekomendasi. Oh harga terendah. Cari properti. Gak ada juga. Kalau ganti tempat?
+[00:02:10] Speaker 2: Satu satu aja. Satu satu. Oke. Cari properti. Tidak ditemukan. Nara lo bisa pakai ini. Rekomendasi. Oh harga terendah. Cari properti. Gak ada juga. Kalau ganti tempat?
 
-[00:02:23] SPEAKER_00: Ganti tempat. Winda Basudara. Cari. Gak ada juga. Apa karena harga minimumnya nol? Coba harga maksimumnya sepuluh juta deh. Cari. Gak ada dong. Gak ada ya. Gak ada ya. Udah. Ya udah berarti kosongin aja.
+[00:02:23] Moderator: Ganti tempat. Winda Basudara. Cari. Gak ada juga. Apa karena harga minimumnya nol? Coba harga maksimumnya sepuluh juta deh. Cari. Gak ada dong. Gak ada ya. Gak ada ya. Udah. Ya udah berarti kosongin aja.
 
-[00:02:50] SPEAKER_01: Oke semua di kosongin. Kok tak boleh? Hi, oke kosong kosong kosong cari properti mesti nol ya? Ada nol. Hmm. Bersekitar.
+[00:02:50] Speaker 2: Oke semua di kosongin. Kok tak boleh? Hi, oke kosong kosong kosong cari properti mesti nol ya? Ada nol. Hmm. Bersekitar.
 
-[00:03:10] SPEAKER_00: Mungkin ini namanya namanya ada enggak? Namanya. Oh ya. Namanya lombok ininya di Bali. Iya.
+[00:03:10] Moderator: Mungkin ini namanya namanya ada enggak? Namanya. Oh ya. Namanya lombok ininya di Bali. Iya.
 
-[00:03:16] SPEAKER_01: Sorry ya. Cari properti tiga properti ditemukan.
+[00:03:16] Speaker 2: Sorry ya. Cari properti tiga properti ditemukan.
 
-[00:03:21] SPEAKER_00: Terlalu terlalu dong. Kau mahal buangat.
+[00:03:21] Moderator: Terlalu terlalu dong. Kau mahal buangat.
 
-[00:03:25] SPEAKER_01: Ininya kosong. Ini sudah di harga terendah.
+[00:03:25] Speaker 2: Ininya kosong. Ini sudah di harga terendah.
 
-[00:03:29] SPEAKER_00: Oh iya.
+[00:03:29] Moderator: Oh iya.
 
-[00:03:29] SPEAKER_01: Hmm.
+[00:03:29] Speaker 2: Hmm.
 
-[00:03:30] SPEAKER_00: Coba rasa filter aja deh.
+[00:03:30] Moderator: Coba rasa filter aja deh.
 
-[00:03:31] SPEAKER_01: Coba kalau kita ganti ini deh, ganti gas house ya.
+[00:03:31] Speaker 2: Coba kalau kita ganti ini deh, ganti gas house ya.
 
-[00:03:35] SPEAKER_00: Dua beda beda lagi nih lima seribu.
+[00:03:35] Moderator: Dua beda beda lagi nih lima seribu.
 
-[00:04:04] SPEAKER_01: Oke. Oke. Terus, lo. Coba. Emang gua milih asal sih. Gak apa. Menyimpan ini.
+[00:04:04] Speaker 2: Oke. Oke. Terus, lo. Coba. Emang gua milih asal sih. Gak apa. Menyimpan ini.
 
-[00:04:07] UNKNOWN: Oh jadi lo cari properti yang emang lo bener mau lo wish list. Terus balik lagi ke pih. Oke, gua pengen coba apartemen deh.
+[00:04:07] [atribusi belum terverifikasi]: Oh jadi lo cari properti yang emang lo bener mau lo wish list. Terus balik lagi ke pih. Oke, gua pengen coba apartemen deh.
 
-[00:04:08] SPEAKER_01: Apartemen kemudian gua akan mau wish list. Oh ini lucu. Dung simpan dah.
+[00:04:08] Speaker 2: Apartemen kemudian gua akan mau wish list. Oh ini lucu. Dung simpan dah.
 
-[00:04:15] SPEAKER_00: Dah. Kau balik lagi. Balik lagi. Coba.
+[00:04:15] Moderator: Dah. Kau balik lagi. Balik lagi. Coba.
 
-[00:04:19] SPEAKER_01: K atas. K atas. Ada. Oke. Asyik.
+[00:04:19] Speaker 2: K atas. K atas. Ada. Oke. Asyik.
 
-[00:04:23] SPEAKER_00: Udah itu doang. Terus lo nasi kasten ya sebentar ya. Oke.
+[00:04:23] Moderator: Udah itu doang. Terus lo nasi kasten ya sebentar ya. Oke.

@@ -10,11 +10,11 @@ Data utama berisi 20 blok lengkap pada route `/`, sehingga ada 20 selisih pasang
 
 1. Laporkan statistik deskriptif VueJS dan Svelte secara terpisah: `n`, mean, SD, median, kuartil, IQR, minimum, dan maksimum.
 2. Untuk setiap blok dan metrik, hitung `d_i = Vue_i - Svelte_i`. Mean selisih `d_i` sama dengan selisih mean kedua framework jika semua pasangan lengkap.
-3. Periksa distribusi `d_i` dengan Shapiro-Wilk dan Q-Q plot. Jika cukup mendekati normal, gunakan uji t berpasangan dua arah. Jika tidak normal atau konstan, gunakan uji permutasi berpasangan dua arah.
-4. Pada uji permutasi, tukar label VueJS/Svelte hanya di dalam pasangan, setara dengan membalik tanda setiap `d_i`. Gunakan 100.000 permutasi. Asumsinya label dapat dipertukarkan di dalam pasangan di bawah hipotesis nol.
+3. Periksa distribusi `d_i` dengan Q–Q plot dan gunakan Shapiro–Wilk sebagai diagnostik pelengkap. Terapkan uji t berpasangan dua arah secara seragam pada metrik dengan selisih bervariasi. Laporkan metrik dengan selisih konstan secara deskriptif.
+4. Untuk pemeriksaan sensitivitas, balik tanda setiap `d_i` secara acak dalam 100.000 simulasi. Interpretasi pemeriksaan ini bergantung pada asumsi bahwa label VueJS/Svelte dapat dipertukarkan di dalam pasangan di bawah hipotesis nol.
 5. Hitung interval kepercayaan 95% mean selisih dengan bootstrap percentile 20.000 kali, mengambil ulang pasangan utuh.
 6. Laporkan Cohen `d_z = mean(d_i) / SD(d_i)` bila SD selisih tidak nol. Jika seluruh selisih identik, ukuran efek terstandar tidak terdefinisi.
-7. Sesuaikan lima nilai p metrik utama menggunakan prosedur Holm. Keputusan akhir menggunakan `p_Holm < 0,05` dan dibaca bersama besar serta interval selisih.
+7. Terapkan prosedur Holm pada keluarga lima metrik secara terpisah untuk uji t dan pemeriksaan sensitivitas. Pada uji t, masukkan nilai 1 hanya untuk mempertahankan ukuran keluarga bagi metrik dengan selisih konstan. Baca `p_Holm < 0,05` bersama besar dan interval selisih.
 
 Hipotesis untuk setiap metrik adalah `H0: mean selisih pasangan = 0` melawan `H1: mean selisih pasangan != 0`. Nilai `d_i > 0` berarti VueJS memiliki nilai metrik lebih tinggi; untuk FCP, LCP, Speed Index, TBT, dan CLS, nilai lebih rendah lebih baik.
 
@@ -26,11 +26,11 @@ Holt dan Sullivan (2023) membahas uji permutasi khusus pasangan serta penggunaan
 
 ## Evaluasi UX
 
-UX tetap deskriptif. Setiap responden mencoba kedua prototipe dengan urutan A–B atau B–A yang diseimbangkan, menjalankan Think Aloud pada masing-masing prototipe, dan mengisi UEQ segera setelah masing-masing rangkaian tugas. Enam skala UEQ diringkas untuk setiap prototipe; selisih skor dalam pasangan responden diringkas menurut arah dan mean tanpa uji signifikansi VueJS–Svelte.
+Keenam skala UEQ diringkas secara deskriptif dari penilaian berpasangan. Setelah pasangan diverifikasi, uji t berpasangan dua arah direncanakan secara eksploratif pada *Efficiency* dan *Perspicuity* apabila diagnostik selisih mendukung. Laporkan mean selisih, interval kepercayaan t 95% per skala, dan nilai p terkoreksi Holm.
 
 ## Jawaban singkat saat seminar atau sidang
 
-> Satu pasangan Lighthouse terdiri atas run VueJS dan Svelte yang dikumpulkan dalam satu blok dengan kondisi yang sama. Saya menghitung selisih VueJS dikurangi Svelte per blok. Normalitas diuji pada selisih tersebut. Jika selisih mendekati normal, digunakan uji t berpasangan; jika tidak, label hanya ditukar di dalam pasangan pada uji permutasi. Interval kepercayaan diperoleh dengan mengambil ulang pasangan utuh, dan lima nilai p dikoreksi dengan Holm. UX dilaporkan secara deskriptif.
+> Satu pasangan Lighthouse terdiri atas run VueJS dan Svelte yang dikumpulkan dalam satu blok dengan kondisi yang sama. Saya menghitung selisih VueJS dikurangi Svelte per blok. Uji t berpasangan digunakan pada metrik dengan selisih bervariasi. Pembalikan tanda menjadi pemeriksaan sensitivitas dan interval kepercayaan diperoleh dengan mengambil ulang pasangan utuh. Untuk UEQ, keenam skala diringkas secara deskriptif dan dua skala dipilih untuk rencana uji eksploratif.
 
 ## Referensi
 

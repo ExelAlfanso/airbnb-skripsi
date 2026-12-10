@@ -66,12 +66,13 @@ set_source(5, source)
 notebook["cells"][6]["source"] = [
     "## Inferensi berdasarkan selisih pasangan\n",
     "\n",
-    "Normalitas dinilai pada `d_i = Vue_i - Svelte_i`. Jika selisih mendekati normal digunakan uji t berpasangan; jika tidak digunakan uji permutasi dengan membalik tanda selisih di dalam pasangan. Bootstrap mengambil ulang pasangan utuh.\n",
+    "Uji t berpasangan diterapkan secara seragam pada metrik dengan selisih bervariasi. Q–Q plot dan Shapiro–Wilk menjadi diagnostik. Pembalikan tanda digunakan sebagai pemeriksaan sensitivitas. Bootstrap mengambil ulang pasangan utuh.\n",
 ]
 
 set_source(8, '''LIGHTHOUSE_METRICS = ["FCP", "LCP", "SPEED INDEX", "TBT", "CLS"]
 ALPHA = 0.05
 RNG = np.random.default_rng(20260925)
+SIGN_RNG = np.random.default_rng(20260925)
 
 def holm_adjust(p_values):
     order, adjusted, running_max = np.argsort(p_values), np.empty_like(p_values), 0.0
@@ -88,7 +89,7 @@ def paired_permutation_pvalue(differences, resamples=100_000):
     if not np.ptp(differences):
         return 1.0 if differences[0] == 0 else 2 / (2 ** len(differences))
     observed = abs(differences.mean())
-    signs = RNG.choice([-1, 1], size=(resamples, len(differences)))
+    signs = SIGN_RNG.choice([-1, 1], size=(resamples, len(differences)))
     simulated = abs((signs * differences).mean(axis=1))
     return (np.count_nonzero(simulated >= observed - 1e-12) + 1) / (resamples + 1)
 
@@ -99,21 +100,24 @@ def analyze_metric(group):
     differences = (pair["vue"] - pair["svelte"]).to_numpy(float)
     shapiro_p = stats.shapiro(differences).pvalue if np.ptp(differences) else np.nan
     ci_low, ci_high = paired_ci(differences)
-    use_t = np.isfinite(shapiro_p) and shapiro_p > ALPHA
-    result = stats.ttest_1samp(differences, 0) if use_t else None
     sd_difference = differences.std(ddof=1)
+    result = stats.ttest_1samp(differences, 0) if np.ptp(differences) else None
     return {"n_pairs": len(differences), "mean_difference": differences.mean(), "sd_difference": sd_difference,
             "ci_low": ci_low, "ci_high": ci_high, "shapiro_difference_p": shapiro_p,
-            "test": "Uji t berpasangan" if use_t else "Permutasi berpasangan",
-            "statistic": result.statistic if use_t else differences.mean(),
-            "p_raw": result.pvalue if use_t else paired_permutation_pvalue(differences),
+            "test": "Uji t berpasangan" if result is not None else "Selisih konstan",
+            "statistic": result.statistic if result is not None else np.nan,
+            "p_raw": result.pvalue if result is not None else np.nan,
+            "p_sign_flip": paired_permutation_pvalue(differences),
             "effect": differences.mean() / sd_difference if sd_difference else np.nan, "effect_name": "Cohen dz"}
 
 analysis_data = data[data["metric"].isin(LIGHTHOUSE_METRICS)]
 results = [{"scenario": scenario, "metric": metric} | analyze_metric(group) for (scenario, metric), group in analysis_data.groupby(["scenario", "metric"], sort=True)]
 inferential = pd.DataFrame(results)
-inferential["p_holm"] = holm_adjust(inferential["p_raw"].to_numpy(float))
-inferential["decision"] = np.where(inferential["p_holm"] < ALPHA, "Tolak H0", "Gagal menolak H0")
+p_raw = inferential["p_raw"]
+inferential["p_holm"] = holm_adjust(p_raw.fillna(1.0).to_numpy(float))
+inferential["p_sign_flip_holm"] = holm_adjust(inferential["p_sign_flip"].to_numpy(float))
+inferential["decision"] = np.where(p_raw.isna(), "Tidak diuji", np.where(inferential["p_holm"] < ALPHA, "Tolak H0", "Gagal menolak H0"))
+inferential.loc[p_raw.isna(), "p_holm"] = np.nan
 inferential.to_csv(LIGHTHOUSE_ROOT / "inferential.csv", index=False)
 display(inferential.round(4))
 

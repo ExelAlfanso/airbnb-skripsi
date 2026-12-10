@@ -12,6 +12,10 @@ It targets SQLite-compatible Cloudflare D1 through Drizzle ORM.
 
 The seed provides identical initial wishlist values to both frontends.
 Wishlist toggles remain local browser state and are never written back to D1.
+The separate large-catalog seed keeps the original 36 properties intact and
+adds deterministic variants with matching image, amenity, and wishlist
+relations until the catalog contains 10,000 properties. Apply
+seeds/catalog-large-additions.sql only after seeds/catalog.sql.
 
 ## Change the schema
 

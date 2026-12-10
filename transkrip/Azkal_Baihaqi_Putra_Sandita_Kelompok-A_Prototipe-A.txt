@@ -1,0 +1,64 @@
+Sumber: azkal_a.txt | Lampiran pengguna
+Kelompok: Kelompok A
+Sesi: Prototipe A
+Catatan penyuntingan: Lampiran asli tidak memuat timestamp atau label pembicara. Giliran Moderator dan Speaker direkonstruksi dari isi percakapan serta urutan tugas. Bagian yang atribusinya tidak cukup jelas ditandai; timestamp tidak ditambahkan.
+
+[Atribusi belum terverifikasi]: Nggak pakai Maze deh, bedanya apa? Interview gini apa pakai? Bisa sih, tapi kayak gue nggak ngerti cara settingnya gitu loh. Soalnya kayak gue terakhir nih, terakhir setting tuh kayak aneh gitu loh. Soalnya kan kalau Messi tuh kan ngasih objektif kan, kayak harus neken-neken gini-gini. Tapi kayak objektifnya tuh kayak pas usernya udah sampai objektif, tapi kayak nggak keset jadi sukses gitu loh. Iya, kenapa nggak minta tolong Alfred, anjing? Dia malas, anjing. Dia dia paling malas bantu orang cowok. Jadi kayak, aduh, mending gue record. Gue sebenarnya cuma ngasih dokumentasi aja sih, kayak record terus kayak transkrip gitu.
+
+Moderator: Ya, oke. Jadi dijelasin ya, ini kan ada dua prototipe. Terus nanti lo bakal ngetes keduanya nih, ngetes yang A dulu. Terus habis selesai ngetes A, lo ngejawab kuesioner, terus ngetes B, terus jawab kuesioner lagi, gitu.
+
+Speaker: Oke, siap, siap, siap, siap.
+
+Moderator: Oke, nanti pas ngetes gue kasih beberapa objektif. Dan untuk ans, untuk ngetes A sama B, objektifnya sama, gitu. Oke, mulai ya, mulai ya.
+
+Moderator: Jadi pertama lo nyari-nyari villa. Filter-nya, L-nya dua nih, bukan L-nya satu, L-nya dua. Terus ada filter lanjutan tuh. Nah, di filter lanjutan itu lo nanti nyari villa berdasarkan jumlah tamu doang.
+
+Speaker: Oke.
+
+Moderator: Sudah nih, sudah boleh dilakukan nih. Terus tentuin besok mau tamu aja.
+
+Speaker: Tiga.
+
+Moderator: Dah, coba cari.
+
+[Atribusi belum terverifikasi]: Saya baru pertanyaan di sini.
+
+Moderator: Oke, oke. Wait, wait, coba konfirmasi.
+
+Moderator: Oke, udah. Terus next pakai filter lanjutan lagi. Sekarang tentuin harga minimumnya berapa, maksimumnya berapa, dan lain-lain.
+
+Moderator: Eh, minimumnya empat ribu karena lu nggak punya uang. Maksimumnya tiga juta lah.
+
+Speaker: Oke, tiga juta, tiga juta, udah. Minimum, maksimum dalam?
+
+Moderator: Boleh, boleh. Coba cari.
+
+Speaker: Oh, masih delapan ya.
+
+Moderator: Oke, terus next coba tentuin kamar tidur deh, misalnya kayak tiga gitu. Coba kamar tidur tiga gitu. Eh, tempat tidur, kamar tidur tiga.
+
+Speaker: Oke. Oke, sih.
+
+Moderator: Next, lo sekarang urutkan untuk nyari harga terendah dari search ini.
+
+Speaker: Oke. Scroll. Oke. Oke, sih.
+
+Moderator: Next, lo coba klik salah satu, terus lo simpan atau wishlist, terus lo balik lagi ke page ini.
+
+Speaker: Terus balik lagi. Oke, siap.
+
+Moderator: Terus coba lo reset filter. Terus lo coba apa ya? Nge-load more, lo scroll ke bawah paling bawah, terus load more sampai mentok.
+
+Speaker: Banyak nih. Oke.
+
+Moderator: Oke, sudah. Siap. Menurut lo UI-nya gimana nih? Bingung nggak menurut lo? Atau kayak B aja yang masih dimengerti? Bingung nggak?
+
+Speaker: Gede. Gede banget.
+
+Moderator: Gede banget ya?
+
+Speaker: Gede banget.
+
+Moderator: Oke, oke, oke. Siap, siap. Langsung jawab aja question-nya, kau.
+
+Speaker: Oke. Kita langsung isi.

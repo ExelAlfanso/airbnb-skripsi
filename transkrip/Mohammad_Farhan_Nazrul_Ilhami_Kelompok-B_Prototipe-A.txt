@@ -1,0 +1,12 @@
+Sumber: farhan_a.txt | Lampiran pengguna
+Kelompok: Kelompok B
+Sesi: Prototipe A (CSV baris 37)
+Catatan: Paragraf dirapikan. Lampiran tidak memuat timestamp atau label pembicara.
+
+Untuk objektif pertama sama kayak tadi sih, jadi kamu, tapi coba kamu kali ini nyoba pakai itunya tuh yang ada search input fieldnya, coba kamu kayak cari villa, terus juga sama kayak tadi, cari udah sekarang jumlah tamu. Katamu aja. Oke, gak ada ya. Coba keywordnya villa aja gitu. Oke.
+
+Terus sama kayak tadi, selanjutnya pakai filter lanjutan yang lain, kayak harga minimumnya berapa, maksimumnya berapa dan lain-lain. Oke. Oke, dapatkah? Coba cari. Hmm. Coba diatur-atur lagi sampai dapat. Ya. Apa harga minimumnya coba? Cire. Apa tempat tidurnya? Coba tempat tidurnya nol coba. Oh. Kosongin aja kalau gitu atau satu. Buset. Coba keywordnya dihapus aja keywordnya. Ya. Oke.
+
+Ship terus coba kamu pakai short lagi nyari harga terendah. Oke. Ship terus coba kamu klik salah satu ke page itu guest housenya, terus kamu wishlist, terus kamu balik lagi. Oke. Terus reset filter. Coba kamu scroll paling bawah, terus. Lot more sampai untuk deh.
+
+Oke sudah jawab kuesioner lagi. Eh UI. Tapi sejauh ini ada kayak ada perbedaan gitu nggak? Ah overall enggak ya. Nggak ya. Nggak. Oke untuk UI-nya membingungkan nggak menurutmu? Atau biasa aja? Oke sip-sip langsung aja tuh langsung dijawab kuesionernya. Nih bu.

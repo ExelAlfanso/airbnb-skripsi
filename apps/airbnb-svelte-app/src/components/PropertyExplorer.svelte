@@ -11,11 +11,14 @@
     createCatalogSearchParams,
     createDefaultFilters,
     createPropertyPath,
+    ACTIVE_CATALOG_SIZE,
+    CATALOG_SWITCH_ENABLED,
     fetchCatalogOptions,
     fetchPropertyDetail,
     fetchPropertyPage,
     parseCatalogFilters,
     parsePropertySlug,
+    switchCatalogSize,
   } from "../catalog";
   import PropertyDetailView from "./PropertyDetail.svelte";
   import PropertyGrid from "./PropertyGrid.svelte";
@@ -238,6 +241,16 @@
       <span class="brand__mark" aria-hidden="true">A</span>
       <span translate="no">Airbnb</span>
     </a>
+    {#if CATALOG_SWITCH_ENABLED}
+      <div class="catalog-switch">
+        <p class="catalog-switch__status" aria-live="polite">
+          Dataset aktif: {ACTIVE_CATALOG_SIZE === "36" ? "36" : "10.000"} properti
+        </p>
+        <button class="catalog-switch__button" type="button" onclick={switchCatalogSize}>
+          Pindah ke {ACTIVE_CATALOG_SIZE === "36" ? "10.000" : "36"} data
+        </button>
+      </div>
+    {/if}
   </header>
 
   <main id="main-content" class="container">

@@ -60,6 +60,23 @@ curl https://your-worker-url/health
 bun run infra:dev --stage dev_yourname
 ```
 
+## Optional large-catalog check
+
+The large-catalog stack uses synthetic variants and is separate from the 36-property thesis database and regular deployment. Treat its results as extra technical or exploratory evidence, separate from the main UEQ study.
+
+From `apps/api`, review and deploy it with:
+
+```bash
+bun run infra:large-catalog:plan
+bun run infra:large-catalog:deploy
+```
+
+This uses the `ux_large_catalog` stage and prints separate API, Vue, and Svelte URLs. Remove only that stage with:
+
+```bash
+bun run infra:large-catalog:destroy
+```
+
 ## 7. Remove a stage
 
 This deletes resources managed by that stack stage:

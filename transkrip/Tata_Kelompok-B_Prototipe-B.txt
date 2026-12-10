@@ -2,78 +2,78 @@
 Kelompok: Kelompok B
 Sesi: Prototipe B
 
-[00:00:00] SPEAKER_00: apa?
+[00:00:00] [atribusi belum terverifikasi, kode otomatis 00]: apa?
 
-[00:02:49] SPEAKER_02: Oke, sama kalian mau? Yang berapa? Ada itu yang empat. Agak panjang.
+[00:02:49] [atribusi belum terverifikasi, kode otomatis 02]: Oke, sama kalian mau? Yang berapa? Ada itu yang empat. Agak panjang.
 
-[00:02:50] SPEAKER_03: Apa yang paling murah?
+[00:02:50] Speaker 2: Apa yang paling murah?
 
-[00:03:07] UNKNOWN: Nah, yes. Yang lima ratus lho, bukan?
+[00:03:07] [atribusi belum terverifikasi]: Nah, yes. Yang lima ratus lho, bukan?
 
-[00:03:12] SPEAKER_02: Harga harganya lima ratus lima puluh. Lima ratus.
+[00:03:12] [atribusi belum terverifikasi, kode otomatis 02]: Harga harganya lima ratus lima puluh. Lima ratus.
 
-[00:03:17] SPEAKER_01: Iya. Oke, pada itu nomor itu paling murah.
+[00:03:17] Moderator: Iya. Oke, pada itu nomor itu paling murah.
 
-[00:03:22] SPEAKER_02: Eh, aku belum lihat semuanya sih.
+[00:03:22] [atribusi belum terverifikasi, kode otomatis 02]: Eh, aku belum lihat semuanya sih.
 
-[00:03:24] SPEAKER_03: Empat. Oh, ada empat tiga puluh.
+[00:03:24] Speaker 2: Empat. Oh, ada empat tiga puluh.
 
-[00:03:29] SPEAKER_00: Empat tiga puluh.
+[00:03:29] [atribusi belum terverifikasi, kode otomatis 00]: Empat tiga puluh.
 
-[00:03:31] SPEAKER_02: Oh, ya empat tiga puluh kali lima ratus.
+[00:03:31] [atribusi belum terverifikasi, kode otomatis 02]: Oh, ya empat tiga puluh kali lima ratus.
 
-[00:03:35] UNKNOWN: Yes.
+[00:03:35] [atribusi belum terverifikasi]: Yes.
 
-[00:03:36] SPEAKER_01: Next. Terus kamu coba tempat yang kau isi simpan, mau tidak? Isi simpan.
+[00:03:36] Moderator: Next. Terus kamu coba tempat yang kau isi simpan, mau tidak? Isi simpan.
 
-[00:04:01] UNKNOWN: Iya.
+[00:04:01] [atribusi belum terverifikasi]: Iya.
 
-[00:04:02] SPEAKER_04: Jus besi murah. Oke.
+[00:04:02] [atribusi belum terverifikasi, kode otomatis 04]: Jus besi murah. Oke.
 
-[00:04:03] SPEAKER_03: Yes.
+[00:04:03] Speaker 2: Yes.
 
-[00:04:05] SPEAKER_02: Ya, jus besi murah.
+[00:04:05] [atribusi belum terverifikasi, kode otomatis 02]: Ya, jus besi murah.
 
-[00:04:08] SPEAKER_00: Coba wawancara dulu. Coba ke kita wawancara. Oke, oke, sebentar lagi.
+[00:04:08] [atribusi belum terverifikasi, kode otomatis 00]: Coba wawancara dulu. Coba ke kita wawancara. Oke, oke, sebentar lagi.
 
-[00:04:17] SPEAKER_03: Kau bosen, bos. Iya. Tuh, kalian.
+[00:04:17] Speaker 2: Kau bosen, bos. Iya. Tuh, kalian.
 
-[00:04:20] UNKNOWN: Kalian.
+[00:04:20] [atribusi belum terverifikasi]: Kalian.
 
-[00:04:21] SPEAKER_00: Bapak apa sih?
+[00:04:21] [atribusi belum terverifikasi, kode otomatis 00]: Bapak apa sih?
 
-[00:04:29] SPEAKER_01: Oke. Bapak tes lagi kalian mau ngajak wawancara?
+[00:04:29] Moderator: Oke. Bapak tes lagi kalian mau ngajak wawancara?
 
-[00:04:30] SPEAKER_02: Ada komentar. Si filter kenapa nggak mau ya? Iya. Filternya kali.
+[00:04:30] [atribusi belum terverifikasi, kode otomatis 02]: Ada komentar. Si filter kenapa nggak mau ya? Iya. Filternya kali.
 
-[00:04:32] SPEAKER_00: Kenapa? Karena slow living. Iya. Mata nih slow living, nggak mau masuk. Coba lagi deh.
+[00:04:32] [atribusi belum terverifikasi, kode otomatis 00]: Kenapa? Karena slow living. Iya. Mata nih slow living, nggak mau masuk. Coba lagi deh.
 
-[00:04:39] SPEAKER_03: Oh, oh iya kan, maaf
+[00:04:39] Speaker 2: Oh, oh iya kan, maaf
 
-[00:04:55] SPEAKER_02: gangce, aku nggak angger lagi. Di aku kalian. Berapa seratus? Abos?
+[00:04:55] [atribusi belum terverifikasi, kode otomatis 02]: gangce, aku nggak angger lagi. Di aku kalian. Berapa seratus? Abos?
 
-[00:05:10] UNKNOWN: Wipe, ttc plus dua, ttc plus satu. Berarti tadi gara-gara. Lima ratus tiga puluh deh.
+[00:05:10] [atribusi belum terverifikasi]: Wipe, ttc plus dua, ttc plus satu. Berarti tadi gara-gara. Lima ratus tiga puluh deh.
 
-[00:05:12] SPEAKER_01: Sama pas nyari tadi di searching. Kenapa?
+[00:05:12] Moderator: Sama pas nyari tadi di searching. Kenapa?
 
-[00:05:37] UNKNOWN: Emang nggak ada sih ya? Kalau aku tulis hotel. Berarti emang nggak ada.
+[00:05:37] [atribusi belum terverifikasi]: Emang nggak ada sih ya? Kalau aku tulis hotel. Berarti emang nggak ada.
 
-[00:05:37] SPEAKER_03: Tidak ada hotel di sini. Iya. Kau cari langsung hotel, biasa kan nama itunya? Oke.
+[00:05:37] Speaker 2: Tidak ada hotel di sini. Iya. Kau cari langsung hotel, biasa kan nama itunya? Oke.
 
-[00:05:38] UNKNOWN: Kau pilih, coba. Villa. Oke.
+[00:05:38] [atribusi belum terverifikasi]: Kau pilih, coba. Villa. Oke.
 
-[00:05:38] SPEAKER_02: Yes. Oke, terus kau isi U A Q yang aku kasih link. Iya. oke ini share tab ini share tab form
+[00:05:38] [atribusi belum terverifikasi, kode otomatis 02]: Yes. Oke, terus kau isi U A Q yang aku kasih link. Iya. oke ini share tab ini share tab form
 
-[00:05:44] SPEAKER_01: buka form ya bebas bebas isi aja boleh ini apa itu nama nama nggak
+[00:05:44] Moderator: buka form ya bebas bebas isi aja boleh ini apa itu nama nama nggak
 
-[00:05:50] SPEAKER_02: boleh nama lengkap ini ada tulisan kau
+[00:05:50] [atribusi belum terverifikasi, kode otomatis 02]: boleh nama lengkap ini ada tulisan kau
 
-[00:05:59] SPEAKER_01: yaudah nama aja berarti nama biasa aja ini tulis enggak
+[00:05:59] Moderator: yaudah nama aja berarti nama biasa aja ini tulis enggak
 
-[00:06:11] SPEAKER_00: apa apa abisnya si pemerintah itu loh yang namanya si PP terus ini apa tapi
+[00:06:11] [atribusi belum terverifikasi, kode otomatis 00]: apa apa abisnya si pemerintah itu loh yang namanya si PP terus ini apa tapi
 
-[00:06:22] SPEAKER_04: nama-nama abisnya jalin
+[00:06:22] [atribusi belum terverifikasi, kode otomatis 04]: nama-nama abisnya jalin
 
-[00:06:24] SPEAKER_00: si ada sisi ada si si anis lo en aja lo en ada e si kontol oke
+[00:06:24] [atribusi belum terverifikasi, kode otomatis 00]: si ada sisi ada si si anis lo en aja lo en ada e si kontol oke
 
-[00:06:30] SPEAKER_01: terus ada l ada ewa kau itu b terus sesi b prototipe berikutnya terus kau isi bebas
+[00:06:30] Moderator: terus ada l ada ewa kau itu b terus sesi b prototipe berikutnya terus kau isi bebas

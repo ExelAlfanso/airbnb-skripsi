@@ -2,6 +2,7 @@
 Kelompok: Kelompok A
 Sesi: Prototipe B
 
-[00:00:00] SPEAKER_00: kayak sama kayak tadi nyari tempat aja dulu sampai dapet oke dapet sih terus next palingan pakai yang filter lanjutan lagi oke oke dapet coba lagi coba udah oke terus palingan kamu cari lagi harga terakhir udah dapet harga oke terus kamu pilih satu terus kamu simpan ini sih simpan terus kamu balik lagi balik lagi terus kalau kata sih oh oke siap terus sama kayak tadi reset filter terus loudmore
+[00:00:00] Moderator: kayak sama kayak tadi nyari tempat aja dulu sampai dapet oke dapet sih terus next palingan pakai yang filter lanjutan lagi oke oke dapet coba lagi coba udah oke terus palingan kamu cari lagi harga terakhir udah dapet harga oke terus kamu pilih satu terus kamu simpan ini sih simpan terus kamu balik lagi balik lagi terus kalau kata sih oh oke siap terus sama kayak tadi reset filter terus loudmore
 
-[00:01:22] SPEAKER_01: terus mentok oke udah sih menurutmu ada bedanya nggak ya saya karena knowledgeku udah ada di yang b ini b ya jadinya lebih gampang ini yang b oke tuh siap siap siap lebih lancar kalau kau itu dia apa hehehe gitulah pokoknya
+[00:01:22] Moderator: terus mentok oke udah sih menurutmu ada bedanya nggak ya
+[00:01:22] Speaker 2: saya karena knowledgeku udah ada di yang b ini b ya jadinya lebih gampang ini yang b oke tuh siap siap siap lebih lancar kalau kau itu dia apa hehehe gitulah pokoknya

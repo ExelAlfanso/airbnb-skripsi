@@ -10,7 +10,40 @@ import type {
 import { createApiClient } from "@airbnb-skripsi/api/client";
 
 const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3001";
-const api = createApiClient(API_URL);
+const CATALOG_36_API_URL = import.meta.env.VITE_CATALOG_36_API_URL;
+const CATALOG_SWITCH_KEY = "airbnb-skripsi-catalog-size";
+type CatalogSize = "36" | "10000";
+
+export const CATALOG_SWITCH_ENABLED =
+  import.meta.env.VITE_CATALOG_SWITCH_ENABLED === "true" &&
+  Boolean(CATALOG_36_API_URL);
+
+function readCatalogSize(): CatalogSize {
+  if (!CATALOG_SWITCH_ENABLED || typeof window === "undefined") {
+    return "10000";
+  }
+
+  return window.localStorage.getItem(CATALOG_SWITCH_KEY) === "36"
+    ? "36"
+    : "10000";
+}
+
+export const ACTIVE_CATALOG_SIZE = readCatalogSize();
+const selectedApiUrl =
+  ACTIVE_CATALOG_SIZE === "36" ? CATALOG_36_API_URL : API_URL;
+const api = createApiClient(selectedApiUrl ?? API_URL);
+
+export function switchCatalogSize(): void {
+  if (!CATALOG_SWITCH_ENABLED) {
+    return;
+  }
+
+  window.localStorage.setItem(
+    CATALOG_SWITCH_KEY,
+    ACTIVE_CATALOG_SIZE === "36" ? "10000" : "36"
+  );
+  window.location.assign("/");
+}
 
 export interface CatalogFilters {
   amenities: string[];
