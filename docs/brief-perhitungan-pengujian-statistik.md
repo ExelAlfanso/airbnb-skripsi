@@ -26,11 +26,11 @@ Holt dan Sullivan (2023) membahas uji permutasi khusus pasangan serta penggunaan
 
 ## Evaluasi UX
 
-Keenam skala UEQ diringkas secara deskriptif dari penilaian berpasangan. Setelah pasangan diverifikasi, uji t berpasangan dua arah direncanakan secara eksploratif pada *Efficiency* dan *Perspicuity* apabila diagnostik selisih mendukung. Laporkan mean selisih, interval kepercayaan t 95% per skala, dan nilai p terkoreksi Holm.
+Keenam skala UEQ diringkas secara deskriptif dari penilaian berpasangan. Analisis eksploratif menggunakan uji t berpasangan dua arah pada *Efficiency*, *Perspicuity*, dan *Dependability*. Laporkan mean selisih, interval kepercayaan t 95% per skala, dan nilai p dengan koreksi Holm untuk tiga uji.
 
 ## Jawaban singkat saat seminar atau sidang
 
-> Satu pasangan Lighthouse terdiri atas run VueJS dan Svelte yang dikumpulkan dalam satu blok dengan kondisi yang sama. Saya menghitung selisih VueJS dikurangi Svelte per blok. Uji t berpasangan digunakan pada metrik dengan selisih bervariasi. Pembalikan tanda menjadi pemeriksaan sensitivitas dan interval kepercayaan diperoleh dengan mengambil ulang pasangan utuh. Untuk UEQ, keenam skala diringkas secara deskriptif dan dua skala dipilih untuk rencana uji eksploratif.
+> Satu pasangan Lighthouse terdiri atas run VueJS dan Svelte yang dikumpulkan dalam satu blok dengan kondisi yang sama. Saya menghitung selisih VueJS dikurangi Svelte per blok. Uji t berpasangan digunakan pada metrik dengan selisih bervariasi. Pembalikan tanda menjadi pemeriksaan sensitivitas dan interval kepercayaan diperoleh dengan mengambil ulang pasangan utuh. Untuk UEQ, keenam skala diringkas secara deskriptif dan tiga skala kualitas pragmatis diuji secara eksploratif.
 
 ## Referensi
 

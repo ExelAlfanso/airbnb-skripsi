@@ -8,7 +8,7 @@ Jalankan dari root repository:
 pnpm run jupyter:analysis
 ```
 
-Notebook juga memuat analisis UEQ dari `apps/skripsi-exel/data_responden.csv`. Perhitungan terpisah ada di `analisis_ueq.py`: keenam skala diringkas secara deskriptif, lalu Efficiency dan Perspicuity diuji dengan uji t berpasangan dua arah dan koreksi Holm.
+Notebook juga memuat analisis UEQ dari `apps/skripsi-exel/data_responden.csv`. Perhitungan terpisah ada di `analisis_ueq.py`. Keenam skala diringkas secara deskriptif. Uji t berpasangan dua arah mencakup Efficiency, Perspicuity, dan Dependability secara eksploratif, dengan koreksi Holm atas tiga nilai p.
 
 Untuk menjalankan langsung dari folder ini:
 

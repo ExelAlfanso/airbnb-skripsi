@@ -19,7 +19,7 @@ SCALES = {
     "Stimulation": ("STI", (5, 6, 7, 18)),
     "Novelty": ("NOV", (3, 10, 15, 26)),
 }
-TEST_SCALES = ("Efficiency", "Perspicuity")
+TEST_SCALES = ("Efficiency", "Perspicuity", "Dependability")
 POSITIVE_ON_RIGHT = {1, 2, 6, 7, 8, 11, 13, 14, 15, 16, 20, 22, 26}
 ITEM_COLUMN = re.compile(r"^(\d{2})\.")
 
@@ -167,7 +167,7 @@ def _inferential_table(paired: pd.DataFrame) -> pd.DataFrame:
 
 
 def _qq_plot(paired: pd.DataFrame):
-    figure, axes = plt.subplots(1, 2, figsize=(13, 5.4))
+    figure, axes = plt.subplots(1, len(TEST_SCALES), figsize=(12, 4), sharey=True)
     for axis, scale in zip(axes, TEST_SCALES, strict=True):
         (theoretical, ordered), (slope, intercept, _) = stats.probplot(
             paired[scale].to_numpy(float), dist="norm", fit=True
@@ -181,7 +181,7 @@ def _qq_plot(paired: pd.DataFrame):
         )
         axis.set_title(scale)
         axis.set_xlabel("Kuantil teoritis normal")
-        axis.set_ylabel("Selisih skor Vue.js − Svelte")
+    axes[0].set_ylabel("Selisih skor Vue.js − Svelte")
     figure.tight_layout()
     return figure
 
