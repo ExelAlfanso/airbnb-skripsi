@@ -87,15 +87,15 @@ describe("catalog utilities", () => {
 
     const searchParams = createCatalogSearchParams(
       filters,
-      new URLSearchParams("maze-session=abc&search=lama&sort=price_asc")
+      new URLSearchParams("external-session=abc&search=lama&sort=price_asc")
     );
 
-    expect(searchParams.get("maze-session")).toBe("abc");
+    expect(searchParams.get("external-session")).toBe("abc");
     expect(searchParams.get("search")).toBe("Bandung");
     expect(searchParams.get("amenities")).toBe("amenity_wifi");
     expect(searchParams.get("sort")).toBe("rating_desc");
     expect(
       createCatalogSearchParams(createDefaultFilters(), searchParams).toString()
-    ).toBe("maze-session=abc");
+    ).toBe("external-session=abc");
   });
 });
