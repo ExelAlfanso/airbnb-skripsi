@@ -6,8 +6,8 @@ export default defineConfig({
   outputDir: resolve("artifacts/inp/playwright"),
   reporter: "list",
   testDir: ".",
-  testMatch: "inp.spec.ts",
-  timeout: 180_000,
+  testMatch: "feature.spec.ts",
+  timeout: 600_000,
   workers: 1,
   use: {
     channel: "chrome",

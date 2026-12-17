@@ -105,7 +105,7 @@ Lampiran A dan B tidak memuat timestamp atau label pembicara. Label Moderator da
 
 ## Frekuensi hambatan Think Aloud berdasarkan transkrip
 
-Ringkasan frekuensi di bawah berasal dari pengodean transkrip sebelum pergantian R01. Rekap terbaru perlu dihitung dari catatan Think Aloud aktif.
+Ringkasan frekuensi di bawah berasal dari pengodean transkrip sebelum pergantian R01. [Rekap hambatan pada 20 catatan aktif](../audit-kesiapan-think-aloud.md#rekap-hambatan-terdokumentasi-untuk-subbab-57) menjadi dasar Subbab 5.7.
 
 A = Vue.js, B = Svelte. Setiap angka menunjukkan jumlah responden unik dengan bukti hambatan pada prototipe tersebut. Satu responden dihitung sekali per hambatan per prototipe, termasuk ketika ia mencoba ulang beberapa kali. Satu episode bisa mendukung dua temuan jika ada bukti untuk hambatan yang berbeda. Arahan rutin moderator tidak dihitung sebagai hambatan. Arahan pemulihan dapat mendukung pencatatan ketika konteksnya jelas.
 
